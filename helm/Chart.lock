@@ -4,12 +4,12 @@ dependencies:
   version: 0.4.0
 - name: onecx-help-svc
   repository: oci://ghcr.io/onecx/charts
-  version: 1.11.0-rc.11
+  version: 1.11.0-rc.12
 - name: onecx-help-bff
   repository: oci://ghcr.io/onecx/charts
   version: 1.11.0-rc.11
 - name: onecx-help-ui
   repository: oci://ghcr.io/onecx/charts
   version: 1.10.0-rc.8
-digest: sha256:990d37223eb7fa57f4dedbf75cc2afb7a60e4c72cdd1feb9c68ade12bbf41efe
-generated: "2026-12-16T06:50:47.795479235Z"
+digest: sha256:1291955f833c45d718569b58f8bb778476d234647d4e12beeb1ac4a135960bab
+generated: "2026-12-18T07:25:28.157817406Z"
